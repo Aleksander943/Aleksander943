@@ -16,9 +16,9 @@ Aplicação Full Stack para gerenciamento financeiro pessoal, com autenticação
 - **Backend:** Node.js, Prisma e PostgreSQL
 - [Frontend](https://github.com/Aleksander943/expense-tracker-frontend)
 - [API](https://github.com/Aleksander943/expense-tracker-api)
-- [Demonstração](https://frontend-theta-rouge.vercel.app)
+- [Demonstração](https://frontend-git-final-aleksander943s-projects.vercel.app/)
 
-### 🧰 Service Marketplace
+### 🧰 Service Marketplace — em desenvolvimento
 
 Marketplace de serviços desenvolvido como aplicação Full Stack, com frontend e API separados.
 
